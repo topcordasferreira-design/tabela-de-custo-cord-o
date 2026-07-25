@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Custos e Formação de Preços",
+  "description": "Calculadora profissional de custos e formação de preço de venda com margem de lucro de 50% (configurável), breakdown detalhado e persistência com Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
